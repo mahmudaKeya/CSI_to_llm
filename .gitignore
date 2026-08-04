@@ -1,0 +1,6 @@
+checkpoints/
+checkpoints/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+W_S_llm_test*.ipynb

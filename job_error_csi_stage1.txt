@@ -1,0 +1,28 @@
+/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torchvision/transforms/_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torchvision/transforms/_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torchvision/transforms/functional_tensor.py:5: UserWarning: The torchvision.transforms.functional_tensor module is deprecated in 0.15 and will be **removed in 0.17**. Please don't rely on it. You probably just need to use APIs in torchvision.transforms.functional or in torchvision.transforms.v2.functional.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/project/pi_ljiao_umassd_edu/mahmuda/Person-in-WiFi-3D-repo/csi_llm/CSI_llm_train.py", line 529, in <module>
+    f_csi = wifi_encoder(y_st)                            # (180, num_samples, 256)
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/transformer.py", line 315, in forward
+    output = mod(output, src_mask=mask, is_causal=is_causal, src_key_padding_mask=src_key_padding_mask_for_layers)
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/transformer.py", line 591, in forward
+    x = self.norm1(x + self._sa_block(x, src_mask, src_key_padding_mask, is_causal=is_causal))
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/transformer.py", line 599, in _sa_block
+    x = self.self_attn(x, x, x,
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/modules/activation.py", line 1205, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/functional.py", line 5224, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+  File "/home/mkeya_umassd_edu/.conda/envs/fetch_env/lib/python3.10/site-packages/torch/nn/functional.py", line 4765, in _in_projection_packed
+    proj = linear(q, w, b)
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu! (when checking argument for argument mat2 in method wrapper_CUDA_mm)

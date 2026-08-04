@@ -1,0 +1,828 @@
+[
+  {
+    "id": 0,
+    "csi": "S11_01",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right hand to shoulder height, fingers slightly curled, then brings it down to chest level while simultaneously raising their left hand to shoulder height, fingers slightly curled. They repeat this motion, alternating hands, keeping their arms bent at the elbows and moving in a controlled, rhythmic manner. Their torso remains relatively still, and their head is slightly tilted forward, maintaining a consistent gaze. The movements are deliberate and repetitive, suggesting a structured, possibly instructional or expressive gesture."
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "csi": "S11_02",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends both arms outward to the sides at shoulder height, then brings them forward and inward in a circular motion, rotating palms upward and inward, before returning to the starting position. This motion is repeated multiple times."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "csi": "S11_03",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward and outward, extending it fully, while keeping their left arm relaxed at their side. Their head remains relatively still, facing forward. The motion is deliberate and controlled, with the right arm moving in a smooth arc from a lower position to a high, extended position. There is no visible repetition of this specific motion within the provided frames."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "csi": "S11_04",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks forward toward the camera, then stops and raises their right hand to their face, covering their mouth and nose area. They hold this position for a moment."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "csi": "S11_05",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is sitting on a chair and slowly leaning forward, then slowly leaning back, repeating this motion. Their arms are resting on their thighs, and their head remains relatively still, looking forward. The movement is slow and controlled, with a slight bounce in the seat as they lean forward and back."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "csi": "S11_06",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright, then bends forward at the waist, keeping legs straight, and returns to the upright position. This motion is repeated."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "csi": "S11_07",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright with feet shoulder-width apart. They raise their right arm upward and then lower it back down in a controlled motion. They repeat this motion with their left arm, raising it upward and lowering it back down. Their head remains mostly still, facing forward, with slight movements to follow the arm motions. The motion is slow and deliberate, with no significant shifts in body posture or position."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "csi": "S11_09",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward and slightly outward, then lowers it back down. They repeat this motion, raising their right arm again and lowering it, while keeping their left arm relaxed at their side. Their head and torso remain mostly stationary throughout the movement."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "csi": "S11_10",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks slowly across the room from left to right, maintaining a steady pace. Their arms swing slightly at their sides as they move. They shift their weight subtly with each step, and their head remains mostly level, occasionally turning slightly to the side. Their posture is upright, and they continue walking without stopping or changing direction significantly."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "csi": "S11_11",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright, then slowly raises their arms upward, extending them fully above their head. They hold this position briefly, then slowly lowers their arms back down to their sides."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "csi": "S11_12",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright with feet shoulder-width apart. They bend forward at the waist, keeping their back straight, lowering their head and upper body toward their knees. They hold this bent position briefly, then return to the upright standing position. This motion is repeated multiple times."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "csi": "S11_13",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person lifts their right knee upward, keeping it bent at the hip, and holds the position while facing forward. Their left leg remains stationary on the ground. Their upper body stays upright and still throughout the motion."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "csi": "S11_16",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises both arms upward, then slowly lowers them back down, repeating this motion."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "csi": "S11_17",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is sitting on a chair. They lean forward slightly, then quickly stand up and move backward, causing motion blur. They then sit back down, returning to their original seated position."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "csi": "S11_18",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person bends forward at the waist, keeping their legs straight, and lowers their upper body toward the floor. Their arms hang down, and their head moves downward as they bend. They hold this bent position briefly before slowly straightening back up to an upright stance."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "csi": "S11_19",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right hand and extends it forward, palm facing outward, as if signaling to stop or greeting. They hold this position briefly, then lower their hand back down to their side."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "csi": "S11_20",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends both arms outward to the sides at shoulder height, then raises them upward above the head in a smooth, continuous motion. They hold the raised position briefly, then lower their arms back down to the sides in a controlled manner. This motion is repeated in a rhythmic pattern."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "csi": "S11_25",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is standing upright with feet together. They begin to perform a jumping jack motion: simultaneously lifting both arms out to the sides and spreading their legs apart, then bringing their arms back down to their sides and closing their legs together, repeating this motion rhythmically. Their feet remain in place during the movement, and their torso stays relatively upright throughout."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "csi": "S11_27",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward, then lowers it back down to their side. They repeat this motion, raising their left arm upward and lowering it back down to their side. The movements are smooth and controlled, with the arms moving in a vertical arc. The person maintains a stable stance throughout, with their feet shoulder-width apart and their torso upright. The motion is rhythmic and deliberate, suggesting a simple, repetitive gesture."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "csi": "S11_28",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises both arms upward, then quickly lowers them back down to their sides in a single fluid motion. They repeat this movement multiple times."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "csi": "S11_29",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward, bending the elbow slightly, and then slowly lowers it back down to their side. This motion is repeated multiple times in a controlled, rhythmic manner. Their left arm remains relaxed at their side throughout the movement. Their torso stays upright and their legs remain stationary, maintaining a stable stance. The motion is deliberate and consistent, suggesting a repetitive exercise or gesture."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "csi": "S11_30",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person lifts their right leg forward and slightly upward, then lowers it back down. They repeat this motion with their left leg, lifting it forward and slightly upward, then lowering it back down. The movements are controlled and deliberate, with the legs moving in a small, repetitive arc. The person maintains an upright posture throughout, with their arms relaxed at their sides. The motion is symmetrical and rhythmic, alternating between the right and left leg."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "csi": "S11_31",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person turns their body to face forward and sits down on a chair. They then adjust their posture, placing their hands on their thighs."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "csi": "S11_32",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person begins in a crouched position with knees bent and arms slightly extended. They then jump upward, extending their arms outward and upward as they rise. Upon landing, they bend their knees to absorb the impact, then transition into a walking motion, stepping forward with alternating legs. Their arms swing naturally in coordination with their walking stride. The motion is fluid and continuous, transitioning seamlessly from the jump to the walk."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "csi": "S21_01",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends their right arm outward to the side, palm facing down, and then slowly brings it back toward their body in a controlled motion. Their head turns slightly in the direction of their extended arm, and their torso remains mostly upright throughout the movement. The motion is deliberate and appears to be a gesturing or pointing action."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "csi": "S21_02",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends their right arm outward to the side, palm facing down, in a sweeping motion. They hold the arm extended for a moment, then slowly retract it back toward their body. Their head turns slightly to follow the direction of their arm movement."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "csi": "S21_04",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person lifts their right leg forward and slightly upward, keeping the knee bent, then lowers it back down. They repeat this motion with their left leg, lifting it forward and slightly upward, keeping the knee bent, then lowering it back down. They alternate legs, performing the movement rhythmically."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "csi": "S21_05",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person leans forward, bending at the waist and reaching down with both hands toward their right knee. They then straighten up, returning to an upright seated position."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "csi": "S21_07",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is walking slowly from right to left across the frame. Their arms swing naturally at their sides, and their legs move in a steady, rhythmic gait. Their head is slightly turned to their left, looking ahead as they walk. The movement is continuous and smooth, with no abrupt changes in pace or direction."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "csi": "S21_12",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is standing with their right leg slightly bent and their left leg extended back, maintaining balance. They are shifting their weight slightly from one foot to the other, keeping their upper body upright and their arms relaxed at their sides. Their head is facing forward, and they appear to be looking straight ahead. The movement is subtle and controlled, suggesting a stance of readiness or preparation for an action."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "csi": "S21_13",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright, then bends their knees and lowers their hips toward the ground, keeping their back straight and core engaged. They maintain a slight forward lean as they descend, then rise back up to the starting position, repeating the motion in a controlled, rhythmic manner. Their arms remain relatively still, close to their sides or slightly bent at the elbows. The movement is smooth and deliberate, with a consistent tempo."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "csi": "S21_15",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is performing a jump rope exercise. They are swinging a jump rope under their feet in a continuous motion while jumping alternately with each foot. Their arms are moving in a circular motion to swing the rope, and their body is slightly bent at the knees with a rhythmic up-and-down motion as they jump. The movement is repetitive and maintains a consistent pace."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "csi": "S21_19",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm and hand upward and outward, then lowers it back down. They repeat this motion, moving their right arm in a smooth, controlled arc. Their head turns slightly to follow the movement of their arm. Their left arm remains mostly stationary at their side."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "csi": "S21_20",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends both arms outward to the sides, then brings them up in a circular motion, palms facing forward, as if conducting or gesturing. The arms move in a controlled, fluid arc from the sides upward and slightly inward, then back down. This motion is repeated multiple times in a rhythmic, deliberate manner. The upper body remains relatively upright and stable throughout, with slight shifts in weight and subtle torso rotation accompanying the arm movements. The motion is smooth and continuous, with no abrupt stops or jerks."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "csi": "S21_21",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person sits down on a chair. They lower their body gradually, bending their knees and hips, until they are seated. Their hands move downward to rest on their thighs or lap. They maintain an upright posture while sitting."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "csi": "S21_23",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks forward a few steps, then stops and stands still with their arms relaxed at their sides. They then slightly raise their right hand, then their left hand, in a gentle, deliberate motion, as if gesturing or preparing to speak. Their head remains mostly still, facing forward."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "csi": "S21_25",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright with feet shoulder-width apart. They raise their right arm upward, extending it fully above their head, then lower it back down to their side. They repeat this motion, raising their right arm up and down in a controlled, repetitive manner."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "csi": "S21_26",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises both arms upward, palms facing forward, and then brings them down in a controlled motion, repeating the movement rhythmically."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "csi": "S21_27",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward, then lowers it while simultaneously raising their left arm upward, then lowers it. This motion is repeated in a rhythmic pattern, alternating between raising the right arm and then the left arm, while keeping their feet relatively stationary."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "csi": "S21_28",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks forward with a relaxed gait, then performs a side leg kick with their right leg, extending it outward to the side while keeping their torso upright. They return their leg to the starting position and continue walking forward."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "csi": "S21_29",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is sitting on a chair. They lean forward, reaching down with both hands to grasp the chair legs. They then lift their body slightly off the chair, keeping their hands on the legs, and hold the position briefly before returning to a seated posture."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "csi": "S21_30",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person bends forward at the waist, keeping their legs relatively straight, and reaches toward their toes with both hands. They then slowly straightens up, returning to an upright standing position. This movement is repeated."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "csi": "S21_31",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is standing still, facing forward. Their arms are slightly bent and hanging at their sides. Their head is upright, and their gaze is directed straight ahead. There is minimal movement, with only slight shifts in weight and minor adjustments in posture, indicating a stationary stance with very little motion."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "csi": "S51_01",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends their right arm outward, pointing with their index finger toward the right side of the frame. Their left hand remains on their hip. Their head turns slightly to follow the direction of their pointing finger. They hold this pose for a moment before lowering their right arm back to their side."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "csi": "S51_02",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises both arms upward, then extends them outward to the sides at shoulder height, maintaining a wide stance. They repeat this motion in a rhythmic, fluid manner, moving their arms in a synchronized, expansive arc. Their upper body remains relatively upright, and their head stays level, focusing forward. The motion is continuous and controlled, suggesting a deliberate, expressive gesture."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "csi": "S51_07",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person lifts their right leg and extends it forward, holding the position briefly. They then lower their leg and repeat the motion with their left leg, extending it forward and holding the position briefly. They alternate between lifting and lowering each leg, maintaining a steady rhythm. Their upper body remains relatively still, with slight shifts in posture to accommodate the leg movements."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "csi": "S51_09",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person stands upright with feet shoulder-width apart. They raise their right hand, extending the index finger upward in a pointing gesture. They hold this position briefly, then lower their right hand to their side while keeping their left hand relaxed at their side. Their head remains facing forward, and their body stays relatively still throughout the motion."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "csi": "S51_10",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises both arms upward, keeping them extended and slightly bent at the elbows, with palms facing forward. They hold this position briefly, then slowly lower their arms back down to their sides in a controlled motion."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "csi": "S51_11",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person extends their right arm upward and slightly forward, then slowly lowers it back down in a controlled, smooth motion. Their torso tilts slightly forward as they lower their arm, maintaining a relaxed posture. The movement is deliberate and fluid, with no abrupt changes in speed or direction."
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "csi": "S51_12",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks forward, then stops and turns their head to look upward and to the right. They then turn their head back to face forward."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "csi": "S51_15",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks forward in a straight line, maintaining a steady pace. Their arms swing naturally at their sides, and their legs move in a rhythmic motion as they advance. Their head remains upright and facing forward, and their posture is upright throughout the movement. They continue walking until they reach the end of the visible space."
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "csi": "S51_21",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person bends forward at the waist, keeping their legs straight, and then slowly straightens up, returning to an upright standing position. They repeat this bending and straightening motion multiple times."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "csi": "S51_23",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person steps forward with their right foot, then their left, shifting their weight slightly with each step. They raise their right arm upward, bending at the elbow, while their left arm remains relaxed at their side. Their head tilts back slightly as they look upward, then they lower their right arm back down to their side. They repeat this motion, stepping forward and raising their right arm, maintaining a rhythmic, deliberate pace."
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "csi": "S51_25",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is standing upright with their feet shoulder-width apart. They are holding a microphone in their right hand, raised to mouth level, and appear to be speaking or singing. Their left hand is relaxed and hanging down by their side. Their head is slightly tilted forward, and their gaze is directed slightly downward. There is minimal movement, with only slight shifts in posture and subtle movements of the head and shoulders as they speak. The microphone remains consistently held near their mouth throughout the clip."
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "csi": "S51_26",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward and outward, extending it fully in a sweeping motion. They hold the arm extended for a moment, then slowly lower it back down to their side. This motion is repeated once more, with the right arm raised upward and outward again, held briefly, and then lowered back down. The movement is deliberate and controlled, with no significant changes in body posture or speed."
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "csi": "S51_27",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person raises their right arm upward and outward, then lowers it while simultaneously shifting their weight and slightly bending their left knee. They then extend their left arm outward to the side, maintaining a balanced stance."
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "csi": "S51_28",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person turns their head and upper body to the right, then begins to walk slowly in that direction, taking small, deliberate steps. Their arms remain relaxed at their sides as they move."
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "csi": "S51_29",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person is sitting on a chair and making small, subtle hand movements, occasionally shifting their weight slightly on the seat. Their head remains mostly still, facing forward, with minimal movement. Their arms are mostly resting on their thighs or slightly raised, but not in a dramatic or expansive motion. There is no significant change in posture or large-scale movement throughout the video."
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "csi": "S51_32",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<csi>\nDescribe the action captured in this WiFi signal."
+      },
+      {
+        "from": "gpt",
+        "value": "The person walks toward the left side of the frame, then turns to face the right side while looking down at their phone. They take a step forward with their right foot, then a step with their left foot, continuing to look down at their phone as they move."
+      }
+    ]
+  }
+]
